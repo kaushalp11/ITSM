@@ -1,0 +1,3 @@
+
+This directory contains operational Excel files for the ITSM Dashboard.
+Managed by server.js initialization logic.

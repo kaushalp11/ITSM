@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Secrets / environment (NEVER commit the live Azure key)
+.env
+.env.local
+.env.*.local
+
+# Local tooling / harness config
+.claude/
+
+# Confidential data dumps & usage logs (Mastek Confidential — not for the repo).
+# The Data/ folder structure is kept via .gitkeep + placeholder.txt.
+Data/*.xlsx
+Data/*.xls
+Data/*.csv

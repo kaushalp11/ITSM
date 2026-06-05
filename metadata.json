@@ -1,0 +1,6 @@
+
+{
+  "name": "ServiceNow CSM Operational KPI Dashboard",
+  "description": "A React dashboard to analyze ServiceNow SLA tickets with GenAI-powered insights using Microsoft Azure OpenAI GPT-5.",
+  "requestFramePermissions": []
+}
