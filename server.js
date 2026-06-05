@@ -17,9 +17,13 @@ const PROJECT_ROOT = process.cwd();
 const LOGS_DIR = path.join(PROJECT_ROOT, 'Data');
 const LOGS_FILE = path.join(LOGS_DIR, 'Volumelogs.xlsx');
 
-// Dual data sources (per Report vs Data Logic spec)
-const INCIDENT_FILE = path.join(LOGS_DIR, '1st Jan 2024 till 10th April 2026_Incident Dump.xlsx');
-const SLA_FILE = path.join(LOGS_DIR, 'SLA_1st Jan 2025 till 19th April 2026.xlsx');
+// Dual data sources (per Report vs Data Logic spec).
+// Canonical fixed names so new exports just need to be saved as these — no code edits,
+// regardless of the date range in the original export filename.
+//   Incident table -> Data/Incident_Dump.xlsx
+//   Task SLA table -> Data/SLA_Dump.xlsx
+const INCIDENT_FILE = path.join(LOGS_DIR, 'Incident_Dump.xlsx');
+const SLA_FILE = path.join(LOGS_DIR, 'SLA_Dump.xlsx');
 
 // Read a sheet by name (preferred) or by index 0 (fallback). Dates returned as JS Date objects.
 function readSheet(filePath, preferredSheetName) {
